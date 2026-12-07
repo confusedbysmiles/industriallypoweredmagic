@@ -17,6 +17,7 @@ contact.html          Email, Instagram, Substack, PO Box
 css/style.css         Single shared stylesheet (design tokens at the top)
 images/               Covers, logo/badge, artwork crops
 CNAME                 Custom domain for GitHub Pages — do not delete
+_workshop/            The hidden /workshop (Cloudflare Worker, not Pages): Google sign-in + approval, shared checklists. See _workshop/README.md
 ```
 
 Every page duplicates the same header and footer markup. When editing either, change every page identically.

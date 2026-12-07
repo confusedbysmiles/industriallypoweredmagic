@@ -1,0 +1,26 @@
+{
+  "name": "ipm-workshop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The hidden workshop at industriallypoweredmagic.com/workshop: Google sign-in, approval, and shared book checklists. One Cloudflare Worker.",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "migrate": "wrangler d1 migrations apply ipm-workshop --remote",
+    "migrate:local": "wrangler d1 migrations apply ipm-workshop --local",
+    "publish-board": "node scripts/publish-board.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261025.1",
+    "typescript": "^5.9.0",
+    "vitest": "^5.0.5",
+    "wrangler": "^4.152.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "workerd@1.20261203.1": true
+  }
+}
